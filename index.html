@@ -57,7 +57,7 @@
     .text-link { padding: 8px 0; border-bottom: 1px solid var(--ink); font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
     .hero-visual { position: relative; min-height: 530px; overflow: hidden; background: #d3d3d3; isolation: isolate; }
     .hero-visual:before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(135deg,#d9d9d9,#858585); }
-    .hero-visual:after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.24)), url("assets/hero.jpg") center/cover no-repeat; }
+    .hero-visual:after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.24)), url("./assets/hero.jpg") center/cover no-repeat; }
     .visual-stamp { position: absolute; right: 22px; top: 22px; width: 100px; height: 100px; border: 1px solid rgba(255,255,255,.8); border-radius: 50%; display: grid; place-items: center; color: white; text-align: center; font-size: 8px; font-weight: 700; line-height: 1.5; letter-spacing: .17em; transform: rotate(12deg); }
     .visual-caption { position: absolute; bottom: 23px; left: 25px; color: white; font-size: 9px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
     .hero-index { position: absolute; right: 24px; bottom: 23px; color: white; font-family: var(--display); font-size: 11px; }
@@ -74,7 +74,7 @@
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(35px, 8vw, 120px); align-items: center; }
     .about-photo { position: relative; min-height: 490px; background: #d1d1d1; overflow: hidden; }
     .about-photo:before { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg,#e1e1e1,#888); }
-    .about-photo:after { content: ""; position: absolute; inset: 0; background: url("assets/about.jpg") center/cover no-repeat; }
+    .about-photo:after { content: ""; position: absolute; inset: 0; background: url("./assets/about.jpg") center/cover no-repeat; }
     .photo-tag { position: absolute; z-index: 1; bottom: 18px; left: 18px; padding: 10px 13px; background: var(--white); font-size: 8px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
     .about-copy .eyebrow { margin-bottom: 18px; }
     .about-copy h3 { max-width: 520px; margin: 0 0 23px; font-family: var(--display); font-size: clamp(30px, 3.8vw, 51px); font-weight: 500; line-height: 1.05; letter-spacing: -.055em; }
@@ -95,9 +95,9 @@
     .gallery-image { position: relative; min-height: 420px; overflow: hidden; background: #d2d2d2; }
     .gallery-card:nth-child(2) .gallery-image { min-height: 490px; }
     .gallery-image:before { content: ""; position: absolute; inset: 0; background: linear-gradient(145deg,#e2e2e2,#929292); }
-    .gallery-card:nth-child(1) .gallery-image:after { background-image: url("assets/look-1.jpg"); }
-    .gallery-card:nth-child(2) .gallery-image:after { background-image: url("assets/look-2.jpg"); }
-    .gallery-card:nth-child(3) .gallery-image:after { background-image: url("assets/look-3.jpg"); }
+    .gallery-card:nth-child(1) .gallery-image:after { background-image: url("./assets/look-1.jpg"); }
+    .gallery-card:nth-child(2) .gallery-image:after { background-image: url("./assets/look-2.jpg"); }
+    .gallery-card:nth-child(3) .gallery-image:after { background-image: url("./assets/look-3.jpg"); }
     .gallery-image:after { content: ""; position: absolute; inset: 0; background-position: center; background-size: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1); }
     .gallery-card:hover .gallery-image:after { transform: scale(1.045); }
     .gallery-meta { display: flex; justify-content: space-between; gap: 15px; padding-top: 17px; }
@@ -284,8 +284,7 @@
           <p class="contact-copy">Tu as une idée en tête ou tu souhaites en savoir plus ? Présente-nous ton projet. Chaque création commence par une conversation.</p>
         </div>
         <div class="contact-links reveal">
-          <a href="https://www.instagram.com/maketheworldspin/" target="_blank" rel="noopener noreferrer"><span><small>Suivre l’univers</small>Instagram</span><span>↗</span></a>
-          <a href="mailto:hello@maketheworldspin.com"><span><small>Parler de ton projet</small>hello@maketheworldspin.com</span><span>↗</span></a>
+          <a href="https://www.instagram.com/pixelbroderie/" target="_blank" rel="noopener noreferrer" aria-label="Contacter Make the World Spin sur Instagram"><span><small>Suivre et contacter</small>@pixelbroderie</span><span>↗</span></a>
         </div>
       </div>
     </section>
@@ -295,6 +294,7 @@
     <div class="footer-inner">
       <div class="footer-brand">MAKE THE WORLD SPIN</div>
       <div class="footer-copy">© <span id="year">2026</span> · Custom wear / Independent creations</div>
+      <a class="footer-top" href="https://www.instagram.com/pixelbroderie/" target="_blank" rel="noopener noreferrer">Instagram @pixelbroderie ↗</a><a class="footer-top" href="https://www.instagram.com/pixelbroderie/" target="_blank" rel="noopener noreferrer">Instagram @pixelbroderie ↗</a>
       <a class="footer-top" href="#home">Retour en haut ↑</a>
     </div>
   </footer>
